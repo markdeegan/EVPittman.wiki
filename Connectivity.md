@@ -10,6 +10,15 @@ According to the technical spec's there are 7 (2 + 5) electrical connections to 
 1. VCC
 1. Ch.B
 
+The 15-Pin plug contains 7 connections as follows:
+Pin3: Blue wire to Optical Encoder
+Pen4: Yellow wire to Optical Encoder
+Pin7: Black wire to Motor
+Pin8: Red wire to Motor
+Pin 13: Black wire to Optical Encoder
+Pin 14: Red wire to Optical Encoder
+
+
 Standard Leads are 22 AWG PVC Insulation, One lead is Red One Lead is Black
 Standard Lead length is 18" +/- 1/2"
 
