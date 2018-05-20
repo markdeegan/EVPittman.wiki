@@ -17,4 +17,4 @@ According to the technical spec's there are 7 (2 + 5) electrical connections to 
 
 Standard Leads are 22 AWG PVC Insulation, One lead is Red One Lead is Black
 Standard Lead length is 18" +/- 1/2"
-Enclosed is a HEDS 910X Optical Encoder
+Enclosed is a HEDS 910X Optical Encoder [image here](https://github.com/markdeegan/EVPittman/upload/master)
