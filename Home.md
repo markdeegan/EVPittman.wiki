@@ -2,6 +2,8 @@ Welcome to the EVPittman wiki!
 
 ***
 
-[Motors](https://github.com/markdeegan/EVPittman/wiki/Motors)
+[Motors](./Motors)
 
 [Motor Drivers](https://github.com/markdeegan/EVPittman/wiki/Motor-Drivers)
+
+[Connectivity](./Connectivity)
