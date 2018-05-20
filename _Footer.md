@@ -1,1 +1,2 @@
-[Motors](https://github.com/markdeegan/EVPittman/wiki/Motors)
+[Motors](./Motors)
+[Motors](./MotorDrivers)
