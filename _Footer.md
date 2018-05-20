@@ -1,2 +1,2 @@
 [Motors](./Motors)
-[Motors](./MotorDrivers)
+[Motor Drivers](./Motor-Drivers)
