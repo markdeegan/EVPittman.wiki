@@ -11,12 +11,13 @@ According to the technical spec's there are 7 (2 + 5) electrical connections to 
 1. Ch.B
 
 The 15-Pin plug contains 7 connections as follows:
-Pin3: Blue wire to Optical Encoder
-Pen4: Yellow wire to Optical Encoder
-Pin7: Black wire to Motor
-Pin8: Red wire to Motor
-Pin 13: Black wire to Optical Encoder
-Pin 14: Red wire to Optical Encoder
+3. Pin3: Blue wire to Optical Encoder
+4. Pin4: Yellow wire to Optical Encoder
+7. Pin7: Black wire to Motor
+8. Pin8: Red wire to Motor
+10. Pin 10 GND Shield
+13. Pin 13: Black wire to Optical Encoder
+14. Pin 14: Red wire to Optical Encoder
 
 
 Standard Leads are 22 AWG PVC Insulation, One lead is Red One Lead is Black
