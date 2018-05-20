@@ -1,2 +1,4 @@
-[Motors](./Motors)
-[Motor Drivers](./Motor-Drivers)
+[Home](./Home),
+[Motors](./Motors),
+[Motor Drivers](./Motor-Drivers),
+[Connectivity](./Connectivity)
