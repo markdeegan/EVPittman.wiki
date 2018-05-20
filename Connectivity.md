@@ -2,7 +2,7 @@ Connectivity to these for the robotics project involved [15-Pin DA15](https://en
 
 ![15PinPlug](https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg)
 
-<img src="https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg" align="left" width="300">
+<a><img src="https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg" align="left" width="300"></a><br>
 
 
 
