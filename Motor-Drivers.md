@@ -10,3 +10,5 @@ These include
 * External PWM
 
 For our projects, we are most likely to use the external PWM option. However, for testing purposes, we may also implement a switch-controlled External Potentiometer/Internal PWM option to mimic analog control of the Pletterberg controllers used in the production project.
+
+The Internal Potentiometer/Internal PWM option would appear most suited to fixed-speed motor control applications.
