@@ -1,6 +1,6 @@
 Connectivity to these for the robotics project involved [15-Pin DA15](https://en.wikipedia.org/wiki/D-subminiature) male plugs on the Motor and matching sockets on the bespoke robot controller. For simplicity, we will continue to use this connectivity. 
 
-<img src="https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg" alt="15PinPlug" style="width: 100px;"/>
+![15PinPlug](https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg" =100x)
 
 According to the technical spec's there are 7 (2 + 5) electrical connections to the motor. These are as follows
 ### Connections to Motors
