@@ -2,6 +2,9 @@ Connectivity to these for the robotics project involved [15-Pin DA15](https://en
 
 ![15PinPlug](https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg)
 
+<a><img src="https://github.com/markdeegan/EVPittman/blob/master/Top-D-Sub-15-pin-DB15-plug-male-solid-pin-module-removable-metal-housing.jpg" align="left" height="48" width="48" ></a>
+
+
 According to the technical spec's there are 7 (2 + 5) electrical connections to the motor. These are as follows
 ### Connections to Motors
 1. GND
