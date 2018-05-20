@@ -14,3 +14,6 @@ According to the technical spec's there are 7 (2 + 5) electrical connections to 
 1. Ch.A
 1. VCC
 1. Ch.B
+
+Standard Leads are 22 AWG PVC Insulation, One lead is Red One Lead is Black
+Standard Lead length is 18" +/- 1/2"
