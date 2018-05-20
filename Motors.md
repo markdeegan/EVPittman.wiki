@@ -11,3 +11,6 @@ According to the technical spec's there are 7 (2 + 5) electrical connections to 
 ### Connections to Motors
 1. GND
 1. NC/Index
+1. Ch.A
+1. VCC
+1. Ch.B
